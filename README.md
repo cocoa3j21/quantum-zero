@@ -17,7 +17,7 @@
 
 | 役割 | 場所 |
 | :--- | :--- |
-| **開発正本** | 本リポジトリ（`Labs/blackhole_sim` のローカル作業ツリー。`ai-budget-meter` にはサブツリーとして未収録） |
+| **開発正本** | 本リポジトリ（`Labs/blackhole_sim` のローカル作業ツリー。親ワークスペースのリポジトリにはサブツリーとして未収録） |
 | **公開リポジトリ（一本化）** | [github.com/cocoa3j21/quantum-zero](https://github.com/cocoa3j21/quantum-zero)（`origin` のみ） |
 | **Zenn** | v2 [40d0f05d16b40f](https://zenn.dev/cocoa3j21/articles/40d0f05d16b40f)（公開）· 原稿 [`zenn_quantum_zero_v2.md`](zenn_quantum_zero_v2.md) · v1 [e612809f1ed613](https://zenn.dev/cocoa3j21/articles/e612809f1ed613) |
 
